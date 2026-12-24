@@ -1,0 +1,20 @@
+# Thu muc bien dich va cache cua Vivado
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+.Xil/
+*.srcs/sources_1/bd/*/ip/
+*.srcs/sources_1/bd/*/ui/
+*.srcs/utils_1/
+
+# Log, journal va file nen
+vivado*.log
+vivado*.jou
+ip_upgrade.log
+*.str
+*.pb
+*.dcp
+*.zip
